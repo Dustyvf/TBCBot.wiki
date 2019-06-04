@@ -7,6 +7,8 @@ The roadmap of things to be developed and also listing of possible ideas
 ## To be done
 * Database
 
-## Ideas
+## Future Plans
 * Currency and items system
 * Timezone difference calculator
+
+## Other Ideas
